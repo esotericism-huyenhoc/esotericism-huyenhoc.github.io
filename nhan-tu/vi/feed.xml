@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Nhân Tử Nguyễn Văn Thọ — Toàn Bộ Tiếng Việt</title>
+<title>Nhân Tử Nguyễn Văn Thọ — Toàn Bộ Tiếng Việt — Chỉ Các Tập Tiếng Việt</title>
 <link>https://henryphamduc.github.io/private-notes/nhan-tu/vi/</link>
 <description>Toàn bộ 51 bản thu tiếng Việt: podcast Trở Về Với Nhất (20 tập), sách nói Đường Vào Triết Học Và Đạo Học (21 bản) và mười chương chắt lọc (10 bản). Nguồn: nhantu.net. Chỉ nghe riêng tư.</description>
 <language>vi</language>
 <atom:link href="https://henryphamduc.github.io/private-notes/nhan-tu/vi/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>Nhân Tử Nguyễn Văn Thọ</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/><image><url>https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg</url><title>Nhân Tử Nguyễn Văn Thọ — Toàn Bộ Tiếng Việt</title><link>https://henryphamduc.github.io/private-notes/nhan-tu/vi/</link></image>
+<itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/><image><url>https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg</url><title>Nhân Tử Nguyễn Văn Thọ — Toàn Bộ Tiếng Việt — Chỉ Các Tập Tiếng Việt</title><link>https://henryphamduc.github.io/private-notes/nhan-tu/vi/</link></image>
 <item>
 <itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/>
 <title>01. [Trở Về Với Nhất — Podcast 20 tập] Tập 01 — Người Thầy Thuốc Đi Tìm Cái Nhất</title>
