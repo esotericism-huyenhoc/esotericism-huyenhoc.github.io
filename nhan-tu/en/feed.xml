@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Nhan Tu Nguyen Van Tho — Complete English Collection</title>
+<title>Nhan Tu Nguyen Van Tho — Complete English Collection — English Episodes Only</title>
 <link>https://henryphamduc.github.io/private-notes/nhan-tu/en/</link>
 <description>All 30 English recordings: The Return to the One podcast (20 episodes) and the 10 synthesized chapters. Source: nhantu.net. Private listening only.</description>
 <language>en</language>
 <atom:link href="https://henryphamduc.github.io/private-notes/nhan-tu/en/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>Nhan Tu Nguyen Van Tho</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/><image><url>https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg</url><title>Nhan Tu Nguyen Van Tho — Complete English Collection</title><link>https://henryphamduc.github.io/private-notes/nhan-tu/en/</link></image>
+<itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/><image><url>https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg</url><title>Nhan Tu Nguyen Van Tho — Complete English Collection — English Episodes Only</title><link>https://henryphamduc.github.io/private-notes/nhan-tu/en/</link></image>
 <item>
 <itunes:image href="https://henryphamduc.github.io/private-notes/nhan-tu/cover-lotus.jpg"/>
 <title>01. [The Return to the One — Podcast (20 episodes)] Episode 01 — The Doctor Who Sought the One</title>
