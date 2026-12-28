@@ -1,0 +1,19 @@
+name: assemble-media
+on:
+  push:
+    paths: ['vi/podcast/media/parts-ngay05/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat vi/podcast/media/parts-ngay05/part* > vi/podcast/media/huyen-hoc-365-ngay05-vi.mp3
+          rm -rf vi/podcast/media/parts-ngay05
+          git config user.name esotericism-huyenhoc
+          git config user.email hpham2022.ca@gmail.com
+          git add -A
+          git commit -m "Huyen Hoc 365 Day 5 media assembled"
+          git push
