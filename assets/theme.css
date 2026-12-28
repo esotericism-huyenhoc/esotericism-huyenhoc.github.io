@@ -56,3 +56,23 @@ h1,h2,h3{font-family:Georgia,'Lora','Be Vietnam Pro',serif!important}
 .card small{color:#6f6046!important}
 footer{color:#4a5548!important}
 @media(prefers-color-scheme:dark){body{background:#101613!important;color:#f3ead8!important}p,li,td{color:#e6ddc9!important}.card,.ep,table{background:#1a211c!important;color:#f3ead8!important;border-color:#334036!important}.card h3,.ep h3,h1,h2,h3{color:#f3ead8!important}.sub,.card p,.ep p,footer{color:#b9c8ba!important}a{color:#e8b36a!important}.card small{color:#cbbd9d!important}.note,.callout{background:#1e2a20!important;color:#f3ead8!important}th{background:#243028!important;color:#e8b36a!important}input{background:#1a211c!important;color:#f3ead8!important}}
+
+/* Banner + grouped cards Dec 28 2026 (Henry image, VI-diacritic fonts Lora/Be Vietnam Pro) */
+h1,h2,h3,.hero h1,header h1{font-family:'Lora','Be Vietnam Pro',Georgia,serif!important}
+body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif!important}
+.banner{position:relative;max-width:1120px;margin:18px auto 8px;border-radius:32px;overflow:hidden;border:1px solid #2a352c;box-shadow:var(--shadow);background:#07130c;isolation:isolate}
+.banner img{display:block;width:100%;height:clamp(340px,46vw,520px);object-fit:cover;object-position:center}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,16,11,.62),rgba(5,16,11,.34) 42%,rgba(5,16,11,.78));z-index:1}
+.banner-text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 26px}
+.banner-text .eyebrow{color:#e8b36a!important;font-family:'Be Vietnam Pro',sans-serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:14px;margin:0 0 10px;text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.banner-text h1{color:#f7efdb!important;font-family:'Lora','Be Vietnam Pro',Georgia,serif!important;font-size:clamp(36px,6vw,64px);line-height:1.18;margin:0 0 14px;text-shadow:0 3px 22px rgba(0,0,0,.9)}
+.banner-text h1::after{margin:16px auto 0}
+.banner-sub{color:#e3efe0!important;font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(16px,2.2vw,20px);line-height:1.65;max-width:880px;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.92)}
+.grid-articles{align-items:stretch}
+.card-group{grid-column:1/-1;margin:30px 0 2px!important;font-size:clamp(22px,3vw,30px)}
+.card-group:first-child{margin-top:6px!important}
+.grid .card{display:flex;flex-direction:column;height:100%}
+.grid .card img.visual,.grid .card>img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.grid .card p{flex:1}
+@media(min-width:900px){.card-featured{grid-column:span 2}}
+@media(max-width:640px){.banner{margin:12px 14px 4px;border-radius:24px}.banner img{height:420px}.banner-text{padding:26px 18px}.banner-sub{font-size:16px}}
